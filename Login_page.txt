@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal Login</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('https://www.w3global.com/img/top-job-websites-to-look-for-in-2021.png'); /* Replace with your image URL */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .login-container {
+            background: rgba(255, 255, 255, 0.8);
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .login-container h2 {
+            margin-bottom: 20px;
+        }
+        .login-container input[type="text"],
+        .login-container input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        .login-container input[type="submit"] {
+            width: 100%;
+            background-color: #4CAF50;
+            color: white;
+            padding: 14px 20px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .login-container input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        .login-card {
+        background-color: #ffffff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+        .logout-btn {
+        width: 100%;
+        margin-top: 5px;
+        padding: 15px;
+        background-color: #007bff;
+        font-size: 1rem;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        }
+        .footer-links {
+        margin-top: 10px;
+        font-size: 12px;
+        }
+
+        .footer-links a {
+        color: black;
+        margin: 10px;
+        font-size: 15px;
+        text-decoration: none;
+        }
+
+        .footer-links a:hover {
+        text-decoration: underline;
+        }
+        </style>
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-card">
+    <h2>Your Path to Success</h2>
+    <form action="/login" method="post">
+        <input type="text" name="username" placeholder="Username" required><br>
+        <input type="password" name="password" placeholder="Password" required><br>
+        <a href="/home">
+            <button type="submit" class="logout-btn" >Login</button>
+        </a>
+        <!-- <input type="submit" value="Login"> -->
+    </form>
+    <div class="footer-links">
+        <a href="/apply"><b>Sign Up to Apply</b></a>
+        <a href="/home"><b>Sign Up as Hr</b></a>
+    </div>
+    </div>
+</div>
+
+</body>
+</html>

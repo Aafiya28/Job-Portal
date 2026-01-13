@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <title>Setting</title>
+</head>
+<style>
+    .navbar {
+    background-color: #34495e;
+    color: white;
+    width: 250px;
+    height: 48rem;
+    padding: 20px;
+    }
+
+    .navbar2 {
+    display: flex;
+    position: fixed;
+    right: 0;
+    justify-items: flex-end;
+    }
+
+    .navbar2 ul {
+        list-style: none;
+        margin-top: 5rem;
+        padding: 1rem;
+    }
+
+    .navbar ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .fa-user {
+        font: 1.2rem "Fira Sans", sans-serif;
+    }
+
+    .navbar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 0;
+    }
+
+    .logout-btn a {
+        color: white;
+        
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        min-height: 100vh;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .content {
+        flex: 1;
+        padding: 20px;
+        margin-left: 4rem;
+        width: 50rem;
+
+    }
+    .logout-btn {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        background-color: #e74c3c;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+        margin-top: 20px;
+        transition: background-color 0.3s;
+    }
+
+    .logout-btn:hover {
+        background-color: #c0392b;
+    }
+
+</style>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li>
+                <a href="/home">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">arrow_back</span>
+                        Back
+                    </i>
+                </a>
+            </li>
+            <h2><span class="material-symbols-outlined">settings</span>Settings</h2>
+            <li>
+                <a href="/">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">manage_accounts</span>
+                        Account Preferecne
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">security</span>
+                        Sign in & Security
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/apply">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">visibility</span>
+                        Visibility
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/setting">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">privacy_tip</span>
+                        Data Privacy
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/setting">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">key_visualizer</span>
+                        Advertising data
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/setting">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">notifications</span>
+                        Notification
+                    </i>
+                </a>
+            </li>
+            <hr>
+            <p>Help Center</p>
+            <p>Professional Community Policies</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility</p>
+            <p>Recommendation Transparency</p>
+            <p>User Agreement</p>
+            <p>End User License Agreement</p>
+            <a href="/">
+                <button type="button" class="logout-btn">
+                    Sign Out
+                </button>
+            </a>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="content">
+            <h1>
+                <span class="material-symbols-outlined">settings</span>
+                Settings<h1>
+            <hr>
+            <br>
+            <h2>
+                <span class="material-symbols-outlined">settings_accessibility</span>
+                Access Control</h2>
+                <p>An essential element of security that determines who is allowed to access certain data, apps, and resources—and in what circumstances.</p>
+            <h3>
+                <span class="material-symbols-outlined">wifi</span>
+                Network & Internet
+            </h3>
+            <br>
+            <h3>
+                <span class="material-symbols-outlined">schedule</span>
+                Time & Date
+            </h3>
+        </div>
+    </div>
+    <nav class="navbar navbar2">
+        <ul>
+            <li>
+                <a href="/">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">work_update</span>
+                        Work_Update
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">contact_support</span>
+                        Get help
+                    </i>
+                </a>
+            </li>
+            <li>
+                <a href="/">
+                    <i class="fas fa-user">
+                        <span class="material-symbols-outlined">comment</span>
+                        Give Feedback
+                    </i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>
